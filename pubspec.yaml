@@ -1,0 +1,67 @@
+name: hd_video_saver
+description: HD Video Saver and Downloader - High quality video downloader for all social media platforms.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # HTTP & Networking
+  connectivity_plus: ^6.0.3
+  dio: ^5.4.0
+  http: ^1.2.0
+
+  # Local Storage
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.2
+
+  # Permissions & Files
+  permission_handler: ^11.3.0
+  open_file: ^3.3.2
+  share_plus: ^7.2.2
+
+  # UI / Animation
+  flutter_animate: ^4.5.0
+  lottie: ^3.1.0
+  cached_network_image: ^3.3.1
+  shimmer: ^3.0.0
+
+
+
+  # Utilities
+  url_launcher: ^6.2.5
+  intl: ^0.19.0
+  uuid: ^4.3.3
+  flutter_svg: ^2.0.10+1
+  percent_indicator: ^4.2.3
+  device_info_plus: ^10.1.0
+  gal: ^2.1.2
+  receive_sharing_intent: ^1.4.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  hive_generator: ^2.0.1
+  build_runner: ^2.4.8
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/icons/app_icon.png"
+  min_sdk_android: 21
+  adaptive_icon_background: "#080C14"
+  adaptive_icon_foreground: "assets/icons/app_icon.png"
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/animations/
+    - assets/icons/
+    - assets/images/
